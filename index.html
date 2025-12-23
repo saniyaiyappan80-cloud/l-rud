@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دكتورة نورة - خدمات تعليمية وأكاديمية متكاملة</title>
+    <!-- خط Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- ملف الستايل -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar sadu-border-bottom">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">
+                <i class="fas fa-graduation-cap"></i> دكتورة <span>نورة</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#" class="active">الرئيسية</a></li>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#universities">الجامعات</a></li>
+                <li><a href="#contact" class="nav-cta">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- الهيدر الرئيسي -->
+    <header class="hero-section">
+        <div class="sadu-pattern"
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0.1; pointer-events: none;">
+        </div>
+        <div class="hero-bg-shape shape-1"></div>
+        <div class="hero-bg-shape shape-2"></div>
+        <div class="container hero-content animate-on-scroll">
+            <h1 class="hero-title">طريقك نحو التفوق<br><span>الأكاديمي
+                    والتميز</span></h1>
+            <p class="hero-subtitle">نقدم خدمات تعليمية شاملة للطلاب والباحثين في المملكة بأعلى معايير الجودة
+                والاحترافية.</p>
+            <div class="hero-buttons">
+                <a href="javascript:void(0)" class="btn btn-primary" onclick="openWhatsApp('استفسار عام')">اطلب خدمتك
+                    الآن <i class="fas fa-arrow-left"></i></a>
+                <a href="#services" class="btn btn-outline">تصفح خدماتنا</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم المميزات -->
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-box animate-on-scroll stagger-1">
+                    <div class="f-icon"><i class="fas fa-medal"></i></div>
+                    <h3>جودة عالية</h3>
+                    <p>نضمن لك أعلى مستويات الدقة والجودة في جميع الأعمال.</p>
+                </div>
+                <div class="feature-box animate-on-scroll stagger-2">
+                    <div class="f-icon"><i class="fas fa-clock"></i></div>
+                    <h3>التزام بالمواعيد</h3>
+                    <p>نحترم وقتك ونسلم الأعمال في الموعد المحدد بدقة.</p>
+                </div>
+                <div class="feature-box animate-on-scroll stagger-3">
+                    <div class="f-icon"><i class="fas fa-user-shield"></i></div>
+                    <h3>خصوصية تامة</h3>
+                    <p>بياناتك وأعمالك في سرية تامة ومحمية بأعلى المعايير.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header premium-title animate-on-scroll">
+                <h2 class="section-title">خدماتنا المتميزة</h2>
+                <p class="section-desc">نقدم حلولاً شاملة ومبتكرة لتلبية احتياجاتك الأكاديمية والمهنية.</p>
+            </div>
+
+            <div class="services-grid animate-on-scroll">
+                <!-- خدمة 1: حل واجبات -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-book-open"></i></div>
+                    <h3>حل واجبات</h3>
+                    <p>حلول دقيقة وشاملة للواجبات الجامعية في مختلف التخصصات.</p>
+                    <a href="javascript:void(0)" class="service-link" onclick="openWhatsApp('حل واجبات')">
+                        اطلب الخدمة <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+
+
+                <!-- خدمة 3: رسائل ماجستير -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>رسائل ماجستير</h3>
+                    <p>دعم أكاديمي متكامل للباحثين في إعداد ومراجعة رسائل الماجستير.</p>
+                    <a href="javascript:void(0)" class="service-link" onclick="openWhatsApp('رسائل ماجستير')">
+                        اطلب الخدمة <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+
+
+
+
+                <!-- خدمة 6: اعداد بحوث -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+                    <h3>اعداد بحوث</h3>
+                    <p>كتابة بحوث علمية وأكاديمية موثقة بالمراجع والمصادر الحديثة.</p>
+                    <a href="javascript:void(0)" class="service-link" onclick="openWhatsApp('اعداد بحوث')">
+                        اطلب الخدمة <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+
+
+                <!-- خدمة 8: رسائل دكتوراة -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-user-graduate"></i></div>
+                    <h3>رسائل دكتوراة</h3>
+                    <p>استشارات ودعم شامل في كافة مراحل إطروحة الدكتوراة.</p>
+                    <a href="javascript:void(0)" class="service-link" onclick="openWhatsApp('رسائل دكتوراة')">
+                        اطلب الخدمة <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <!-- خدمة 9: مشاريع تخرج -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-project-diagram"></i></div>
+                    <h3>مشاريع تخرج</h3>
+                    <p>المساعدة في فكرة وتنفيذ وكتابة مشاريع التخرج بامتياز.</p>
+                    <a href="javascript:void(0)" class="service-link" onclick="openWhatsApp('مشاريع تخرج')">
+                        اطلب الخدمة <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <!-- خدمة 10: استبيانات -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-poll"></i></div>
+                    <h3>استبيانات</h3>
+                    <p>تصميم وتفريغ وتحليل الاستبيانات للدراسات الميدانية.</p>
+                    <a href="javascript:void(0)" class="service-link" onclick="openWhatsApp('استبيانات')">
+                        اطلب الخدمة <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <!-- خدمة 11: حل الاختبارات -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-pencil-alt"></i></div>
+                    <h3>حل الاختبارات</h3>
+                    <p>مساعدة في التحضير وحل نماذج الاختبارات والتكليفات.</p>
+                    <a href="javascript:void(0)" class="service-link" onclick="openWhatsApp('حل الاختبارات')">
+                        اطلب الخدمة <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <!-- خدمة 12: برزنتيشن -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <h3>برزنتيشن</h3>
+                    <p>تصميم عروض تقديمية (PowerPoint) احترافية للعرض والمناقشة.</p>
+                    <a href="javascript:void(0)" class="service-link" onclick="openWhatsApp('برزنتيشن')">
+                        اطلب الخدمة <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- شريط الجامعات -->
+    <section id="universities" class="universities-section animate-on-scroll">
+        <div class="container">
+            <div class="section-header premium-title">
+                <h2 class="section-title">نعتز بخدمة طلاب الجامعات</h2>
+                <p class="section-desc">نقدم وندعم طلاب وطالبات أكثر من 20 جامعة سعودية</p>
+            </div>
+
+            <div class="logos-slider">
+                <div class="logos-track">
+                    <!-- Original List -->
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة أم القرى</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الطائف</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة جدة</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الملك عبد العزيز</span>
+                    </div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>الجامعة الإسلامية</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة طيبة</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الإمام محمد بن سعود</span>
+                    </div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الملك سعود</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الأمير سطام</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة شقراء</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة المجمعة</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة القصيم</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الملك خالد</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة جازان</span></div>
+
+                    <!-- Duplicate 1 -->
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة أم القرى</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الطائف</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة جدة</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الملك عبد العزيز</span>
+                    </div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>الجامعة الإسلامية</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة طيبة</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الإمام محمد بن سعود</span>
+                    </div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الملك سعود</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الأمير سطام</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة شقراء</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة المجمعة</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة القصيم</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الملك خالد</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة جازان</span></div>
+
+                    <!-- Duplicate 2 -->
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة أم القرى</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الطائف</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة جدة</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الملك عبد العزيز</span>
+                    </div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>الجامعة الإسلامية</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة طيبة</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الإمام محمد بن سعود</span>
+                    </div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الملك سعود</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الأمير سطام</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة شقراء</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة المجمعة</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة القصيم</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة الملك خالد</span></div>
+                    <div class="university-logo"><i class="fas fa-university"></i><span>جامعة جازان</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم أعمالنا (Statistics) -->
+    <section id="stats" class="stats-section">
+        <div class="sadu-pattern"
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0.1; pointer-events: none;">
+        </div>
+        <div class="container stats-content animate-on-scroll">
+            <div class="section-header premium-title">
+                <h2 class="section-title stats-title" style="color: #fff !important;">أعمالنا</h2>
+            </div>
+            <div class="stats-grid">
+                <!-- عداد 1 -->
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3 class="counter" data-target="1000">+1000</h3>
+                    <p>أعمال تم الانتهاء منها</p>
+                </div>
+                <!-- عداد 2 -->
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <h3 class="counter" data-target="500">+500</h3>
+                    <p>مستفيد من خدماتنا</p>
+                </div>
+                <!-- عداد 3 -->
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3 class="counter" data-target="100">+100</h3>
+                    <p>رسائل ماجستير ودكتوراه</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المميزات -->
+    <section id="about" class="features-section">
+        <div class="container">
+            <div class="features-container">
+                <div class="features-text">
+                    <div class="section-header premium-title" style="text-align: right; margin-bottom: 40px;">
+                        <h2 class="section-title">لماذا نحن خيارك الأول؟</h2>
+                        <p class="section-desc" style="margin: 0;">نحن لا نقدم مجرد خدمة، بل نقدم تجربة نجاح متكاملة</p>
+                    </div>
+
+                    <div class="feature-box">
+                        <div class="f-icon"><i class="fas fa-award"></i></div>
+                        <div class="f-content">
+                            <h4>ضمان وعود بامتياز</h4>
+                            <p>نلتزم بتقديم أعمال أكاديمية ترقى لمستوى الامتياز وتحقق أهدافك.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-box">
+                        <div class="f-icon"><i class="fas fa-user-lock"></i></div>
+                        <div class="f-content">
+                            <h4>سرية وخصوصية 100%</h4>
+                            <p>بياناتك وتعاملاتك معنا محفوظة بسرية تامة ولا يتم مشاركتها أبداً.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-box">
+                        <div class="f-icon"><i class="fas fa-clock"></i></div>
+                        <div class="f-content">
+                            <h4>التزام دقيق بالمواعيد</h4>
+                            <p>نقدر أهمية الوقت الدراسي، لذا نلتزم بتسليم الأعمال في موعدها المحدد.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- يمكن وضع صورة هنا لاحقاً -->
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer id="contact" class="main-footer" style="position: relative; overflow: hidden;">
+        <div class="sadu-pattern"
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0.05; pointer-events: none;">
+        </div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>دكتورة نورة</h4>
+                    <p>شريكك الأكاديمي الموثوق لتحقيق التفوق والنجاح في مسيرتك الجامعية.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-contact">
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#services">الخدمات</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>تواصل معنا</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fab fa-whatsapp"></i> واتساب: 0562928670</li>
+                        <li><i class="fas fa-envelope"></i> تواصل فوري: 24/7</li>
+                        <li><i class="fas fa-map-marker-alt"></i> المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 موقع دكتورة نورة للخدمات التعليمية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
